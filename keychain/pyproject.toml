@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "keychain"
+version = "0.1.0"
+description = "A utility for securely storing and managing encrypted keys"
+readme = "README.md"
+requires-python = ">=3.8"
+
+authors = [
+    { name = "PSI Nabby"}
+]
+
+dependencies = [
+    "cryptography",
+    "argon2-cffi"
+]
+
+# This is the important part for your CLI
+[project.scripts]
+keychain = "keychain.cli:main"
+
+[project.urls]
+Source = "https://github.com/yourname/apikeymanager"
