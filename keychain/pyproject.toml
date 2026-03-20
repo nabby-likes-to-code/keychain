@@ -23,4 +23,4 @@ dependencies = [
 keychain = "keychain.cli:main"
 
 [project.urls]
-Source = "https://github.com/yourname/apikeymanager"
+Source = "https://github.com/nabby-likes-to-code/keychain"
