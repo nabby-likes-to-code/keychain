@@ -89,7 +89,7 @@ def __encrypt_key__(api_key, password):
         "token": token.decode()     
     }
 
-def __decrypt_api_key__(entry, password):
+def __decrypt_key__(entry, password):
     salt = base64.b64decode(entry["salt"])
     token = entry["token"].encode()
     fernet_key = __derive_key__(password, salt)
