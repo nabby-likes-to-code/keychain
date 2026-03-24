@@ -79,7 +79,7 @@ def __input_password__():
         return password
     return False
 
-def __encrypt_api_key__(api_key, password):
+def __encrypt_key__(api_key, password):
     salt = os.urandom(16)
     fernet_key = __derive_key__(password, salt)
     f = Fernet(fernet_key)
